@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@quitsmx/prettier-config':
         specifier: ^3.1.0
-        version: 3.1.0(prettier@3.6.2)
+        version: 3.1.0(prettier@3.8.0)
       '@tsconfig/strictest':
         specifier: ^2.0.6
         version: 2.0.6
@@ -19,7 +19,7 @@ importers:
         version: 24.9.1
       prettier:
         specifier: ^3.6.2
-        version: 3.6.2
+        version: 3.8.0
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -142,8 +142,8 @@ packages:
     resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
     engines: {node: '>=8.6'}
 
-  prettier@3.6.2:
-    resolution: {integrity: sha512-I7AIg5boAr5R0FFtJ6rCfD+LFsWHp81dolrFD8S79U9tb8Az2nGrJncnMSnys+bpQJfRUzqs9hnA81OAA3hCuQ==}
+  prettier@3.8.0:
+    resolution: {integrity: sha512-yEPsovQfpxYfgWNhCfECjG5AQaO+K3dp6XERmOepyPDVqcJm+bjyCVO3pmU+nAPe0N5dDvekfGezt/EIiRe1TA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -209,9 +209,9 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.19.1
 
-  '@quitsmx/prettier-config@3.1.0(prettier@3.6.2)':
+  '@quitsmx/prettier-config@3.1.0(prettier@3.8.0)':
     optionalDependencies:
-      prettier: 3.6.2
+      prettier: 3.8.0
 
   '@tsconfig/strictest@2.0.6': {}
 
@@ -295,7 +295,7 @@ snapshots:
 
   picomatch@2.3.1: {}
 
-  prettier@3.6.2: {}
+  prettier@3.8.0: {}
 
   queue-microtask@1.2.3: {}
 
